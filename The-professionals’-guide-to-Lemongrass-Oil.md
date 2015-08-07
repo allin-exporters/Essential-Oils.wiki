@@ -20,4 +20,4 @@ Here are so many points and questions about lemongrass oil :
 
 If you want to get answer about the above question/points please visit here:  
 http://goo.gl/TUcBhE
-![lemongrass essential oil](http://www.allinexporters.com/blog/the-professionals-guide-to-lemongrass-oil)
+![lemongrass essential oil](http://img.scoop.it/__bgLs4C1zhDkN61VAGbozl72eJkfbmt4t8yenImKBVvK0kTmF0xjctABnaLJIm9)
