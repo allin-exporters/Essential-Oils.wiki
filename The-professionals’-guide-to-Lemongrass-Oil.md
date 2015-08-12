@@ -6,7 +6,7 @@ Here are so many points and questions about lemongrass oil :
 
 * How the oil of lemongrass oil is processed?
 
-* What are the essential constituents present in lemongrass oil?
+* What are the essential constituents present in [Lemongrass oil](http://www.allinexporters.com/lemongrass-oil.html)?
 
 * What common therapeutic properties are observed in lemongrass oil?
 
