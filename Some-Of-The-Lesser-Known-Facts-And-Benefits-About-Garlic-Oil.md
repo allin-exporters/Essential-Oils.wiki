@@ -14,4 +14,8 @@ Here are so many questions regarding garlic essential oil:-
 
 To get perfect answer/information about the above questions you can visit here: http://goo.gl/Kp8RoR
 
-![garlic oil](http://www.allinexporters.com/blog/some-of-the-lesser-known-facts-and-benefits-about-garlic-oil)
+Sources() :
+
+http://natural-essential-oils.devhub.com/garlic-oil/
+
+![Garlic Oil](http://img.scoop.it/KITFqf2qtQE9CCVpnAWUbjl72eJkfbmt4t8yenImKBVvK0kTmF0xjctABnaLJIm9)
