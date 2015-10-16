@@ -21,6 +21,7 @@ Tea tree essential oil is extracted through the complex process of steam distill
 9. **Detoxifier:** It includes detoxifying agents which help in flushing out hazardous toxins out of the body. And, it also plays a vital role in perspiration which increases the sweating and leads to removal of toxins and uric acid out of the body. 
 
 To get more information about different essential oils uses and benefits you can visit our resources click here: 
+
 **Sources():**
 
 [Allin Exporters](http://www.allinexporters.com/)
