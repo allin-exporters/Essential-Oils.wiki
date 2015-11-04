@@ -15,6 +15,6 @@ If you are a little nostalgic about the smell of first rain from your childhood,
 
 **Sources:()** 
 
-[mitti attar](http://www.allinexporters.com/mitti-attar-or-fullers-earth-or-baked-earth.html) 
+[Mitti Attar](http://www.allinexporters.com/mitti-attar-or-fullers-earth-or-baked-earth.html) 
 
-[mitti attar](http://goarticles.com/article/Tremendous-Benefits-of-Attar-to-the-Mankind/7512202/)
+[Mitti Attar - Article ](http://goarticles.com/article/Tremendous-Benefits-of-Attar-to-the-Mankind/7512202/)
